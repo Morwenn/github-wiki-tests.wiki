@@ -7,7 +7,7 @@
     * [Sorter adapters](Sorter-adapters)
     * [Sorter facade](Sorter-facade)
     * [Sorter traits](Sorter-traits)
-    * [[Measures of presortedness]]
+    * [Measures of presortedness](Measures of presortedness)
 * [[Comparators and projections]]
     * [[Comparators]]
     * [[Comparator adapters]]
