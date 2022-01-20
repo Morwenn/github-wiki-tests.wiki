@@ -2,11 +2,11 @@
 * Sorting library
     * [[Library nomenclature]]
     * [[Sorting functions]]
-    * [Sorters](Sorters.md)
+    * [Sorters](Sorters)
     * [[Fixed-size sorters]]
-    * [Sorter adapters](Sorter-adapters.md)
+    * [Sorter adapters](Sorter-adapters)
     * [Sorter facade](Sorter-facade)
-    * [[Sorter traits]]
+    * [Sorter traits](Sorter-traits)
     * [[Measures of presortedness]]
 * [[Comparators and projections]]
     * [[Comparators]]
@@ -16,7 +16,7 @@
 * [[Miscellaneous utilities]]
 * Tutorials
     * [[Writing a sorter]]
-    * [Writing a `bubble_sorter`](Writing-a-bubble_sorter.md)
+    * [Writing a `bubble_sorter`](Writing-a-bubble_sorter)
     * [[Writing a container-aware algorithm]]
 * [[Tooling]]
 * [[Benchmarks]]
