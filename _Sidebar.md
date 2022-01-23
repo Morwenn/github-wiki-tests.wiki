@@ -1,24 +1,24 @@
-* [[Home]]
+* [Home](Home)
 * Sorting library
-    * [[Library nomenclature]]
-    * [[Sorting functions]]
+    * [Library nomenclature](Library-nomenclature)
+    * [Sorting functions](Sorting-functions)
     * [Sorters](Sorters)
-    * [[Fixed-size sorters]]
+    * [Fixed-size sorters](Fixed-size-sorters)
     * [Sorter adapters](Sorter-adapters)
     * [Sorter facade](Sorter-facade)
     * [Sorter traits](Sorter-traits)
-    * [Measures of presortedness](Measures of presortedness)
-* [[Comparators and projections]]
-    * [[Comparators]]
-    * [[Comparator adapters]]
-    * [[Chainable projections]]
-    * [[Refined functions]]
-* [[Miscellaneous utilities]]
+    * [Measures of presortedness](Measures-of-presortedness)
+* [Comparators and projections](Comparators-and-projections)
+    * [Comparators](Comparators)
+    * [Comparator adapters](Comparator-adapters)
+    * [Chainable projections](Chainable-projections)
+    * [Refined functions](Refined-functions)
+* [Miscellaneous utilities](Miscellaneous-utilities)
 * Tutorials
-    * [[Writing a sorter]]
+    * [Writing a sorter](Writing-a-sorter)
     * [Writing a `bubble_sorter`](Writing-a-bubble_sorter)
-    * [[Writing a container-aware algorithm]]
-* [[Tooling]]
-* [[Benchmarks]]
-* [[Changelog]]
-* [[Original research]]
+    * [Writing a container-aware algorithm](Writing-a-container-aware-algorithm)
+* [Tooling](Tooling)
+* [Benchmarks](Benchmarks)
+* [Changelog](Changelog)
+* [Original research](Original-research)
